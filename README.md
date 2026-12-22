@@ -1,6 +1,6 @@
 # 🕹️ Retro Game AI — Google AI Studio Vibe Coding Codelab
 
-مرحباً بك في مستودع ورشة **Retro Game AI**!  
+مرحباً بك في**Retro Game AI**!  
 في هذا الـ Codelab العملي، ستبني لعبة أركيد كلاسيكية قابلة للعب بالكامل من الصفر داخل **Google AI Studio** بأسلوب **Vibe Coding**—حيث تكتب ما تريده باللغة الطبيعية (`Prompts`) فتظهر اللعبة وتعمل مباشرة في المعاينة الحية (**Live Preview**) **دون الحاجة لحفظ ملفات `.html` أو استخدام محرر أكواد**.
 
 ---
